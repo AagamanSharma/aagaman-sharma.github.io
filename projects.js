@@ -84,10 +84,11 @@ const PROJECTS = [
 ];
 
 const SKILLS = {
-  "Programming and web development": ["Python", "Django", "Flask", "JavaScript", "HTML", "CSS", "C++"],
-  "Databases": ["PostgreSQL"],
-  "Networking and IT support": ["Network troubleshooting", "DNS configuration", "IT support"],
-  "Server administration and virtualization": ["VMware ESXi", "Virtual machine provisioning", "NAS integration", "Veeam backup and recovery"],
-  "IoT and embedded systems": ["ESP32", "MPU6050", "Ultrasonic sensors", "Blynk"],
-  "Development tools": ["Git and GitHub", "VS Code", "Leaflet", "Hugging Face"]
+  "Programming and web development": ["Python", "C++", "JavaScript", "Django", "Flask", "HTML", "CSS"],
+  "Databases": ["PostgreSQL", "MySQL"],
+  "Computer vision and data": ["OpenCV", "dlib", "NumPy", "Matplotlib"],
+  "Networking and IT support": ["TCP/IP", "DNS", "LAN", "Network troubleshooting"],
+  "Server administration and virtualization": ["Ubuntu Server", "Linux", "VMware ESXi", "Virtualization", "NAS", "Backup and recovery"],
+  "IoT and embedded systems": ["ESP32", "Arduino", "Embedded systems"],
+  "Development tools": ["Git", "GitHub", "VS Code", "Windows"]
 };
