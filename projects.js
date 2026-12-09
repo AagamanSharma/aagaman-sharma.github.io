@@ -19,13 +19,29 @@ const PROJECTS = [
   },
   {
     name: "Parkie",
-    subtitle: "Smart parking system",
+    subtitle: "Smart parking space detection system",
     status: "Prototype",
-    stack: ["Django", "Python"],
+    stack: ["Python", "Django", "Ultrasonic sensors"],
     features: [
-      "Camera-based parking monitoring",
-      "Tracks 12 parking slots",
-      "Refreshes images and a slot grid instead of streaming continuous video"
+      "Monitors 12 parking slots and classifies each as empty, booked or occupied",
+      "Converts raw ultrasonic distance readings into slot status using logical conditions",
+      "Color-coded indicators for quick parking decisions",
+      "Threshold tuning and noise filtering to reduce false detections"
+    ],
+    links: []
+  },
+  {
+    name: "House Rental Management System",
+    subtitle: "Console-based rental management system",
+    status: "Completed",
+    stack: ["C++", "File handling"],
+    features: [
+      "Tenant record creation and rent tracking",
+      "Payment updates and due calculations",
+      "Input validation and edge-case handling to prevent incorrect entries",
+      "Structured data storage using file read, write and update operations",
+      "Workflows tested for accurate rent calculations and consistent records",
+      "Later rebuilt as the Tenant Ledger web application"
     ],
     links: []
   },
@@ -37,6 +53,19 @@ const PROJECTS = [
     features: [
       "Distance monitoring and posture-related alerts",
       "Buzzer sounds when the measured distance exceeds 15 cm"
+    ],
+    links: []
+  },
+  {
+    name: "EyezOnYou",
+    subtitle: "AI-based facial recognition system",
+    status: "Prototype",
+    stack: ["Python", "dlib", "OpenCV"],
+    features: [
+      "Real-time facial recognition",
+      "Face datasets managed and structured for matching and performance analysis",
+      "Data cleaning and processing to improve recognition results",
+      "Visualized outputs and system performance for evaluation"
     ],
     links: []
   },
