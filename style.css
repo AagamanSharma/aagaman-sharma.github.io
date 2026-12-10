@@ -51,6 +51,8 @@ h3{font-size:1.1rem;font-weight:600}
 .status.in-progress{border-style:dashed}
 .p-body{padding:0 .25rem 1.5rem;animation:open .25s ease-out}
 .p-body ul:not(.tags){margin:0;padding-left:1.2rem;max-width:44rem}
+.p-overview{margin:0 0 .25rem;max-width:44rem}
+.p-type{margin:0 0 .75rem;color:var(--muted);font-size:.9rem}
 .p-links{display:flex;gap:1rem;margin:1rem 0 0}
 .job{margin-bottom:1.75rem}
 .meta{color:var(--muted);margin:.25rem 0 .5rem}

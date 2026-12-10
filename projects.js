@@ -6,6 +6,8 @@ const PROJECTS = [
     name: "Sahayata",
     subtitle: "Donation management platform",
     status: "In progress",
+    overview: "A donation platform being built to connect donors and NGOs, with admin oversight, chat and map-based features.",
+    type: "Team project",
     stack: ["Django", "PostgreSQL", "Leaflet", "Hugging Face"],
     features: [
       "Separate roles for donors, NGOs and admins",
@@ -21,6 +23,8 @@ const PROJECTS = [
     name: "Parkie",
     subtitle: "Smart parking space detection system",
     status: "Prototype",
+    overview: "A prototype that uses ultrasonic readings to show which of 12 parking slots are empty, booked or occupied.",
+    type: "Team project",
     stack: ["Python", "Django", "Ultrasonic sensors"],
     features: [
       "Monitors 12 parking slots and classifies each as empty, booked or occupied",
@@ -34,14 +38,15 @@ const PROJECTS = [
     name: "House Rental Management System",
     subtitle: "Console-based rental management system",
     status: "Completed",
+    overview: "A C++ console program for tenant records, rent tracking and due calculations, later rebuilt as Tenant Ledger.",
+    type: "Solo project",
     stack: ["C++", "File handling"],
     features: [
       "Tenant record creation and rent tracking",
       "Payment updates and due calculations",
       "Input validation and edge-case handling to prevent incorrect entries",
       "Structured data storage using file read, write and update operations",
-      "Workflows tested for accurate rent calculations and consistent records",
-      "Later rebuilt as the Tenant Ledger web application"
+      "Workflows tested for accurate rent calculations and consistent records"
     ],
     links: []
   },
@@ -49,6 +54,8 @@ const PROJECTS = [
     name: "PosturePal",
     subtitle: "ESP32 Posture Monitoring System",
     status: "Completed",
+    overview: "An ESP32 posture monitor using distance and motion sensing, with buzzer alerts and a Blynk dashboard.",
+    type: "Team project",
     stack: ["ESP32", "Ultrasonic sensor", "MPU6050", "Blynk"],
     features: [
       "Distance monitoring and posture-related alerts",
@@ -60,6 +67,8 @@ const PROJECTS = [
     name: "EyezOnYou",
     subtitle: "AI-based facial recognition system",
     status: "Prototype",
+    overview: "A prototype for real-time facial recognition using Python, dlib and OpenCV.",
+    type: "Team project",
     stack: ["Python", "dlib", "OpenCV"],
     features: [
       "Real-time facial recognition",
@@ -73,11 +82,14 @@ const PROJECTS = [
     name: "Tenant Ledger",
     subtitle: "Tenant management application",
     status: "In progress",
+    overview: "A web app where landlords register tenants, calculate monthly dues, record payments and print PDF receipts. Still in development.",
+    type: "Solo project",
     stack: ["Flask", "HTML", "JavaScript"],
     features: [
-      "Personal web application converted from my own C++ console program",
-      "Flask backend with a plain HTML and JavaScript frontend",
-      "Still under development and not deployed"
+      "Monthly dues covering rent, KUKL water, electricity and waste fee",
+      "Payment records and printable PDF receipts",
+      "Separate landlord accounts, managed by an admin",
+      "Deleted records can be restored"
     ],
     links: []
   }

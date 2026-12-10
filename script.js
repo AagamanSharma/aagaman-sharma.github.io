@@ -28,6 +28,8 @@
     d.appendChild(s);
 
     var body = el("div", "p-body");
+    body.appendChild(el("p", "p-overview", p.overview));
+    body.appendChild(el("p", "p-type", p.type));
     var ul = el("ul");
     p.features.forEach(function (f) { ul.appendChild(el("li", "", f)); });
     body.appendChild(ul);
