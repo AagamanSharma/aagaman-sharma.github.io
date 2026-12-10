@@ -46,9 +46,9 @@ const PROJECTS = [
     links: []
   },
   {
-    name: "ESP32 Posture Monitoring System",
-    subtitle: "Posture alerts from distance and motion sensing",
-    status: "Prototype",
+    name: "PosturePal",
+    subtitle: "ESP32 Posture Monitoring System",
+    status: "Completed",
     stack: ["ESP32", "Ultrasonic sensor", "MPU6050", "Blynk"],
     features: [
       "Distance monitoring and posture-related alerts",
