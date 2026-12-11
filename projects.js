@@ -48,7 +48,7 @@ const PROJECTS = [
       "Structured data storage using file read, write and update operations",
       "Workflows tested for accurate rent calculations and consistent records"
     ],
-    links: []
+    links: [{ label: "Source code", url: "https://github.com/AagamanSharma/House-Rental-Management-System" }]
   },
   {
     name: "PosturePal",
@@ -61,7 +61,7 @@ const PROJECTS = [
       "Distance monitoring and posture-related alerts",
       "Buzzer sounds when the measured distance exceeds 15 cm"
     ],
-    links: []
+    links: [{ label: "Source code", url: "https://github.com/AagamanSharma/PosturePal" }]
   },
   {
     name: "EyezOnYou",
